@@ -90,7 +90,7 @@ Your originals stay unchanged. You download separate files and decide how to app
 
 ## What Vultr does here
 
-Rewind is built for [Vultr Agent Rush, Challenge 1: Blast Radius Zero](https://lablab.build/ai-hackathons/vultr-hackathon). The useful part of the infrastructure is that code and uploaded files can be handled on copies, inside isolation, while the controller checks the result separately.
+Rewind is built for zero-blast-radius code execution on ephemeral Vultr hosts.
 
 | Component | Its job | Code |
 | --- | --- | --- |
